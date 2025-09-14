@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bukti Pembayaran</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: sans-serif;
+      background-color: #f5f8fc;
+      color: #333;
+      padding: 40px;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      /* padding: 30px; */
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .payment-box {
+      width: 90%; 
+      margin-left:5%;
+      background-color: #f1f1f1;
+      padding-top: 5pt;
+      padding-bottom: 5pt;
+      border-radius: 1pt;
+      margin-top: 25px;
+      margin-bottom: 20px;
+    }
+
+    .bold {
+      font-weight: bold;
+    }
+
+    .amount {
+      font-weight: normal;
+    }
+
+    .greeting {
+      margin-bottom: 10px;
+      /* font-size: 12pt; 
+      https://i.imgur.com/JxbJZzf.png*/
+    }
+    .container p {
+      padding-left: 6%;
+    }
+    .wrapper{
+      width:50%;
+      background-color: red;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper" >
+    <div class="container">
+      <div id="header" style="width: 100%;padding: 0;background: #00D000;
+      text-align: center;padding-bottom: 35pt;padding-top: 35pt;margin-bottom: 40pt;">
+        <img src="https://indodana-web.imgix.net/assets/INDODANA-FINTECH-WHITE.png?auto=compress?w=150" 
+        alt="" style="width: 120pt;">
+      </div>
+      <img src="https://i.imgur.com/znc4XvJ.png" alt="" style="width: 90%; margin-left:5%;margin-bottom: 20pt;">
+      <p class="greeting"> <strong>Hai AZZA NUR AINIYAH</strong>,</p>
+      <p>
+        Terima kasih, pembayaranmu telah diterima.<br />
+        Berikut detail pembayaranmu:
+      </p>
+
+      <div class="payment-box">
+        <p>Total Pembayaran : <span class="amount"><span class="bold">Rp1.000.000</span></span></p>
+        <p>Tanggal Pembayaran : <span class="bold">11 Juni 2025, 20:47</span></p>
+      </div><br>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,5 @@
+// src/config/api.js
+
+export const API_ENDPOINTS = {
+  products: `${import.meta.env.VITE_API_BASE_URL}/product`,
+}
